@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1600" viewBox="0 0 2400 1600">
+<defs>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#233043" flood-opacity="0.16"/></filter>
+  <marker id="arrow-2d4059" markerWidth="14" markerHeight="14" refX="11" refY="5" orient="auto"><path d="M0,0 L12,5 L0,10 Z" fill="#2d4059"/></marker>
+<marker id="arrow-2f6fb3" markerWidth="14" markerHeight="14" refX="11" refY="5" orient="auto"><path d="M0,0 L12,5 L0,10 Z" fill="#2f6fb3"/></marker>
+<marker id="arrow-2f8c5a" markerWidth="14" markerHeight="14" refX="11" refY="5" orient="auto"><path d="M0,0 L12,5 L0,10 Z" fill="#2f8c5a"/></marker>
+<marker id="arrow-c36a1d" markerWidth="14" markerHeight="14" refX="11" refY="5" orient="auto"><path d="M0,0 L12,5 L0,10 Z" fill="#c36a1d"/></marker>
+<marker id="arrow-bc4749" markerWidth="14" markerHeight="14" refX="11" refY="5" orient="auto"><path d="M0,0 L12,5 L0,10 Z" fill="#bc4749"/></marker>
+<marker id="arrow-6d5bd0" markerWidth="14" markerHeight="14" refX="11" refY="5" orient="auto"><path d="M0,0 L12,5 L0,10 Z" fill="#6d5bd0"/></marker>
+  <linearGradient id="paper" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fbfcff"/><stop offset="1" stop-color="#eef4fb"/></linearGradient>
+  <style>
+    text { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; }
+    .card { filter: url(#shadow); }
+  </style>
+</defs>
+<rect width="100%" height="100%" fill="url(#paper)"/>
+<circle cx="2180" cy="120" r="160" fill="#dcecff" opacity="0.65"/>
+<circle cx="180" cy="1460" r="210" fill="#e1f4e8" opacity="0.55"/>
+<text x="120" y="115" fill="#142033" font-size="52" font-weight="900" text-anchor="start">
+<tspan x="120" dy="0">13号知识图 ②：CPU 为什么不能对中断请求立即处理</tspan>
+</text>
+<text x="124" y="200" fill="#526173" font-size="29" font-weight="520" text-anchor="start">
+<tspan x="124" dy="0">关键词：当前指令完成、断点明确、现场可恢复、开中断、未屏蔽。</tspan>
+</text>
+<g class="card">
+  <g>
+    <rect x="170" y="340" width="340" height="430" rx="22" fill="#eaf3ff" stroke="#2f6fb3" stroke-width="4"/>
+    <rect x="170" y="340" width="340" height="70" rx="22" fill="#2f6fb3"/>
+    <path d="M170 388h340v22h-340z" fill="#2f6fb3"/>
+    <text x="340" y="385" fill="#ffffff" font-size="26" font-weight="800" text-anchor="middle">
+<tspan x="340" dy="0">外设发出中断请求</tspan>
+</text>
+    <text x="204" y="456" fill="#14385f" font-size="31" font-weight="520" text-anchor="start">
+<tspan x="204" dy="0">请求可以随时来，由外</tspan>
+<tspan x="204" dy="43">设接口中的中断逻辑决</tspan>
+<tspan x="204" dy="43">定。</tspan>
+</text>
+  </g></g><g>
+    <line x1="510" y1="555" x2="615" y2="555" stroke="#2d4059" stroke-width="7" stroke-linecap="round" marker-end="url(#arrow-2d4059)"/>
+    
+  </g><g class="card">
+  <g>
+    <rect x="615" y="340" width="340" height="430" rx="22" fill="#fff2e4" stroke="#c36a1d" stroke-width="4"/>
+    <rect x="615" y="340" width="340" height="70" rx="22" fill="#c36a1d"/>
+    <path d="M615 388h340v22h-340z" fill="#c36a1d"/>
+    <text x="785" y="385" fill="#ffffff" font-size="26" font-weight="800" text-anchor="middle">
+<tspan x="785" dy="0">当前指令必须执行完</tspan>
+</text>
+    <text x="649" y="456" fill="#5d3212" font-size="31" font-weight="520" text-anchor="start">
+<tspan x="649" dy="0">不能在指令中途切开，</tspan>
+<tspan x="649" dy="43">否则 ALU、访存、写</tspan>
+<tspan x="649" dy="43">回、标志位可能是半成</tspan>
+<tspan x="649" dy="43">品。</tspan>
+</text>
+  </g></g><g>
+    <line x1="955" y1="555" x2="1060" y2="555" stroke="#2d4059" stroke-width="7" stroke-linecap="round" marker-end="url(#arrow-2d4059)"/>
+    
+  </g><g class="card">
+  <g>
+    <rect x="1060" y="340" width="340" height="430" rx="22" fill="#eaf8f0" stroke="#2f8c5a" stroke-width="4"/>
+    <rect x="1060" y="340" width="340" height="70" rx="22" fill="#2f8c5a"/>
+    <path d="M1060 388h340v22h-340z" fill="#2f8c5a"/>
+    <text x="1230" y="385" fill="#ffffff" font-size="26" font-weight="800" text-anchor="middle">
+<tspan x="1230" dy="0">CPU 检查中断条件</tspan>
+</text>
+    <text x="1094" y="456" fill="#164830" font-size="31" font-weight="520" text-anchor="start">
+<tspan x="1094" dy="0">通常在一条指令执行完</tspan>
+<tspan x="1094" dy="43">、取下一条指令前检查</tspan>
+<tspan x="1094" dy="43">。</tspan>
+</text>
+  </g></g><g>
+    <line x1="1400" y1="555" x2="1505" y2="555" stroke="#2d4059" stroke-width="7" stroke-linecap="round" marker-end="url(#arrow-2d4059)"/>
+    
+  </g><g class="card">
+  <g>
+    <rect x="1505" y="340" width="340" height="430" rx="22" fill="#f1edff" stroke="#6d5bd0" stroke-width="4"/>
+    <rect x="1505" y="340" width="340" height="70" rx="22" fill="#6d5bd0"/>
+    <path d="M1505 388h340v22h-340z" fill="#6d5bd0"/>
+    <text x="1675" y="385" fill="#ffffff" font-size="26" font-weight="800" text-anchor="middle">
+<tspan x="1675" dy="0">开中断 + 未屏蔽</tspan>
+</text>
+    <text x="1539" y="456" fill="#302957" font-size="31" font-weight="520" text-anchor="start">
+<tspan x="1539" dy="0">总开关允许，且该中断</tspan>
+<tspan x="1539" dy="43">源没有被屏蔽。</tspan>
+</text>
+  </g></g><g>
+    <line x1="1845" y1="555" x2="1950" y2="555" stroke="#2d4059" stroke-width="7" stroke-linecap="round" marker-end="url(#arrow-2d4059)"/>
+    
+  </g><g class="card">
+  <g>
+    <rect x="1950" y="340" width="340" height="430" rx="22" fill="#fff0f0" stroke="#bc4749" stroke-width="4"/>
+    <rect x="1950" y="340" width="340" height="70" rx="22" fill="#bc4749"/>
+    <path d="M1950 388h340v22h-340z" fill="#bc4749"/>
+    <text x="2120" y="385" fill="#ffffff" font-size="26" font-weight="800" text-anchor="middle">
+<tspan x="2120" dy="0">保存断点并转 ISR</tspan>
+</text>
+    <text x="1984" y="456" fill="#642222" font-size="31" font-weight="520" text-anchor="start">
+<tspan x="1984" dy="0">断点清楚：当前指令已</tspan>
+<tspan x="1984" dy="43">完成，下一条指令尚未</tspan>
+<tspan x="1984" dy="43">开始。</tspan>
+</text>
+  </g></g>
+  <g class="card">
+  <g>
+    <rect x="170" y="900" width="980" height="350" rx="22" fill="#fff0f0" stroke="#bc4749" stroke-width="4"/>
+    <rect x="170" y="900" width="980" height="70" rx="22" fill="#bc4749"/>
+    <path d="M170 948h980v22h-980z" fill="#bc4749"/>
+    <text x="660" y="945" fill="#ffffff" font-size="34" font-weight="800" text-anchor="middle">
+<tspan x="660" dy="0">为什么不能立即处理？</tspan>
+</text>
+    <text x="204" y="1016" fill="#642222" font-size="31" font-weight="520" text-anchor="start">
+<tspan x="204" dy="0">中断处理会改变当前程序执行流，必须保证当前指令</tspan>
+<tspan x="204" dy="43">已经完成、断点明确、现场可恢复。如果在指令中途</tspan>
+<tspan x="204" dy="43">响应，中断返回后就要从某个微步骤继续，硬件和软</tspan>
+<tspan x="204" dy="43">件语义都会变得很复杂。</tspan>
+</text>
+  </g></g>
+  <g class="card">
+  <g>
+    <rect x="1250" y="900" width="980" height="350" rx="22" fill="#eaf8f0" stroke="#2f8c5a" stroke-width="4"/>
+    <rect x="1250" y="900" width="980" height="70" rx="22" fill="#2f8c5a"/>
+    <path d="M1250 948h980v22h-980z" fill="#2f8c5a"/>
+    <text x="1740" y="945" fill="#ffffff" font-size="34" font-weight="800" text-anchor="middle">
+<tspan x="1740" dy="0">和 DMA 的响应差别</tspan>
+</text>
+    <text x="1284" y="1016" fill="#164830" font-size="31" font-weight="520" text-anchor="start">
+<tspan x="1284" dy="0">DMA 请求的是总线控制权，CPU 完成一次总线事</tspan>
+<tspan x="1284" dy="43">务后就可以让出总线；中断请求的是 CPU 时间，</tspan>
+<tspan x="1284" dy="43">要 CPU 停下当前程序去执行中断服务程序，所以</tspan>
+<tspan x="1284" dy="43">通常要等一条指令结束。</tspan>
+</text>
+  </g></g>
+  <g class="card"><rect x="230" y="1350" width="1940" height="120" rx="28" fill="#203044" stroke="#203044" stroke-width="0"/>
+  <text x="1200" y="1426" fill="#ffffff" font-size="37" font-weight="850" text-anchor="middle">
+<tspan x="1200" dy="0">考研压缩答案：外设可随时请求中断，但 CPU 通常只能在当前指令完成后，在开中断且请求未屏蔽时响应。</tspan>
+</text></g>
+  
+</svg>

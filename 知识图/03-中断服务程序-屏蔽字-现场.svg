@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1600" viewBox="0 0 2400 1600">
+<defs>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#233043" flood-opacity="0.16"/></filter>
+  <marker id="arrow-2d4059" markerWidth="14" markerHeight="14" refX="11" refY="5" orient="auto"><path d="M0,0 L12,5 L0,10 Z" fill="#2d4059"/></marker>
+<marker id="arrow-2f6fb3" markerWidth="14" markerHeight="14" refX="11" refY="5" orient="auto"><path d="M0,0 L12,5 L0,10 Z" fill="#2f6fb3"/></marker>
+<marker id="arrow-2f8c5a" markerWidth="14" markerHeight="14" refX="11" refY="5" orient="auto"><path d="M0,0 L12,5 L0,10 Z" fill="#2f8c5a"/></marker>
+<marker id="arrow-c36a1d" markerWidth="14" markerHeight="14" refX="11" refY="5" orient="auto"><path d="M0,0 L12,5 L0,10 Z" fill="#c36a1d"/></marker>
+<marker id="arrow-bc4749" markerWidth="14" markerHeight="14" refX="11" refY="5" orient="auto"><path d="M0,0 L12,5 L0,10 Z" fill="#bc4749"/></marker>
+<marker id="arrow-6d5bd0" markerWidth="14" markerHeight="14" refX="11" refY="5" orient="auto"><path d="M0,0 L12,5 L0,10 Z" fill="#6d5bd0"/></marker>
+  <linearGradient id="paper" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fbfcff"/><stop offset="1" stop-color="#eef4fb"/></linearGradient>
+  <style>
+    text { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; }
+    .card { filter: url(#shadow); }
+  </style>
+</defs>
+<rect width="100%" height="100%" fill="url(#paper)"/>
+<circle cx="2180" cy="120" r="160" fill="#dcecff" opacity="0.65"/>
+<circle cx="180" cy="1460" r="210" fill="#e1f4e8" opacity="0.55"/>
+<text x="120" y="115" fill="#142033" font-size="52" font-weight="900" text-anchor="start">
+<tspan x="120" dy="0">13号知识图 ③：中断响应、现场、屏蔽字的顺序</tspan>
+</text>
+<text x="124" y="200" fill="#526173" font-size="29" font-weight="520" text-anchor="start">
+<tspan x="124" dy="0">把硬件自动动作、软件保存动作、屏蔽字动作分开背。</tspan>
+</text>
+<g class="card">
+  <g>
+    <rect x="150" y="275" width="900" height="160" rx="22" fill="#eaf3ff" stroke="#2f6fb3" stroke-width="4"/>
+    <rect x="150" y="275" width="900" height="70" rx="22" fill="#2f6fb3"/>
+    <path d="M150 323h900v22h-900z" fill="#2f6fb3"/>
+    <text x="600" y="320" fill="#ffffff" font-size="34" font-weight="800" text-anchor="middle">
+<tspan x="600" dy="0">硬件：中断响应</tspan>
+</text>
+    <text x="184" y="391" fill="#14385f" font-size="31" font-weight="520" text-anchor="start">
+<tspan x="184" dy="0">关中断；保存断点 PC / PSW；转入中断服</tspan>
+<tspan x="184" dy="43">务程序入口。</tspan>
+</text>
+  </g></g><g>
+    <line x1="600" y1="435" x2="600" y2="480" stroke="#2d4059" stroke-width="6" stroke-linecap="round" marker-end="url(#arrow-2d4059)"/>
+    
+  </g><g class="card">
+  <g>
+    <rect x="150" y="480" width="900" height="160" rx="22" fill="#eaf8f0" stroke="#2f8c5a" stroke-width="4"/>
+    <rect x="150" y="480" width="900" height="70" rx="22" fill="#2f8c5a"/>
+    <path d="M150 528h900v22h-900z" fill="#2f8c5a"/>
+    <text x="600" y="525" fill="#ffffff" font-size="34" font-weight="800" text-anchor="middle">
+<tspan x="600" dy="0">软件：进入 ISR</tspan>
+</text>
+    <text x="184" y="596" fill="#164830" font-size="31" font-weight="520" text-anchor="start">
+<tspan x="184" dy="0">保护现场：把中断服务程序会用到的通用寄存器</tspan>
+<tspan x="184" dy="43">等压栈/保存。</tspan>
+</text>
+  </g></g><g>
+    <line x1="600" y1="640" x2="600" y2="685" stroke="#2d4059" stroke-width="6" stroke-linecap="round" marker-end="url(#arrow-2d4059)"/>
+    
+  </g><g class="card">
+  <g>
+    <rect x="150" y="685" width="900" height="160" rx="22" fill="#f1edff" stroke="#6d5bd0" stroke-width="4"/>
+    <rect x="150" y="685" width="900" height="70" rx="22" fill="#6d5bd0"/>
+    <path d="M150 733h900v22h-900z" fill="#6d5bd0"/>
+    <text x="600" y="730" fill="#ffffff" font-size="34" font-weight="800" text-anchor="middle">
+<tspan x="600" dy="0">软件：屏蔽字处理</tspan>
+</text>
+    <text x="184" y="801" fill="#302957" font-size="31" font-weight="520" text-anchor="start">
+<tspan x="184" dy="0">保护旧屏蔽字；设置新屏蔽字；再开中断，允许</tspan>
+<tspan x="184" dy="43">符合优先级规则的嵌套中断。</tspan>
+</text>
+  </g></g><g>
+    <line x1="600" y1="845" x2="600" y2="890" stroke="#2d4059" stroke-width="6" stroke-linecap="round" marker-end="url(#arrow-2d4059)"/>
+    
+  </g><g class="card">
+  <g>
+    <rect x="150" y="890" width="900" height="160" rx="22" fill="#fff2e4" stroke="#c36a1d" stroke-width="4"/>
+    <rect x="150" y="890" width="900" height="70" rx="22" fill="#c36a1d"/>
+    <path d="M150 938h900v22h-900z" fill="#c36a1d"/>
+    <text x="600" y="935" fill="#ffffff" font-size="34" font-weight="800" text-anchor="middle">
+<tspan x="600" dy="0">软件：具体服务</tspan>
+</text>
+    <text x="184" y="1006" fill="#5d3212" font-size="31" font-weight="520" text-anchor="start">
+<tspan x="184" dy="0">设备服务、数据传送、清中断请求、更新缓冲区</tspan>
+<tspan x="184" dy="43">等。</tspan>
+</text>
+  </g></g><g>
+    <line x1="600" y1="1050" x2="600" y2="1095" stroke="#2d4059" stroke-width="6" stroke-linecap="round" marker-end="url(#arrow-2d4059)"/>
+    
+  </g><g class="card">
+  <g>
+    <rect x="150" y="1095" width="900" height="160" rx="22" fill="#fff0f0" stroke="#bc4749" stroke-width="4"/>
+    <rect x="150" y="1095" width="900" height="70" rx="22" fill="#bc4749"/>
+    <path d="M150 1143h900v22h-900z" fill="#bc4749"/>
+    <text x="600" y="1140" fill="#ffffff" font-size="34" font-weight="800" text-anchor="middle">
+<tspan x="600" dy="0">软件：退出 ISR</tspan>
+</text>
+    <text x="184" y="1211" fill="#642222" font-size="31" font-weight="520" text-anchor="start">
+<tspan x="184" dy="0">关中断；恢复旧屏蔽字；恢复现场；开中断或执</tspan>
+<tspan x="184" dy="43">行中断返回。</tspan>
+</text>
+  </g></g>
+  <g class="card">
+  <g>
+    <rect x="1230" y="310" width="500" height="360" rx="22" fill="#fff0f0" stroke="#bc4749" stroke-width="4"/>
+    <rect x="1230" y="310" width="500" height="70" rx="22" fill="#bc4749"/>
+    <path d="M1230 358h500v22h-500z" fill="#bc4749"/>
+    <text x="1480" y="355" fill="#ffffff" font-size="34" font-weight="800" text-anchor="middle">
+<tspan x="1480" dy="0">关中断 / 开中断</tspan>
+</text>
+    <text x="1264" y="426" fill="#642222" font-size="31" font-weight="520" text-anchor="start">
+<tspan x="1264" dy="0">总开关。关中断表示 C</tspan>
+<tspan x="1264" dy="43">PU 暂时不响应新的可</tspan>
+<tspan x="1264" dy="43">屏蔽中断；开中断表示总</tspan>
+<tspan x="1264" dy="43">门打开。</tspan>
+</text>
+  </g></g>
+  <g class="card">
+  <g>
+    <rect x="1760" y="310" width="500" height="360" rx="22" fill="#f1edff" stroke="#6d5bd0" stroke-width="4"/>
+    <rect x="1760" y="310" width="500" height="70" rx="22" fill="#6d5bd0"/>
+    <path d="M1760 358h500v22h-500z" fill="#6d5bd0"/>
+    <text x="2010" y="355" fill="#ffffff" font-size="34" font-weight="800" text-anchor="middle">
+<tspan x="2010" dy="0">中断屏蔽字</tspan>
+</text>
+    <text x="1794" y="426" fill="#302957" font-size="31" font-weight="520" text-anchor="start">
+<tspan x="1794" dy="0">分开关。总门打开后，屏</tspan>
+<tspan x="1794" dy="43">蔽字决定哪些中断源可以</tspan>
+<tspan x="1794" dy="43">打断当前服务程序。</tspan>
+</text>
+  </g></g>
+  <g class="card">
+  <g>
+    <rect x="1230" y="760" width="500" height="360" rx="22" fill="#eaf8f0" stroke="#2f8c5a" stroke-width="4"/>
+    <rect x="1230" y="760" width="500" height="70" rx="22" fill="#2f8c5a"/>
+    <path d="M1230 808h500v22h-500z" fill="#2f8c5a"/>
+    <text x="1480" y="805" fill="#ffffff" font-size="34" font-weight="800" text-anchor="middle">
+<tspan x="1480" dy="0">保护 / 恢复现场</tspan>
+</text>
+    <text x="1264" y="876" fill="#164830" font-size="31" font-weight="520" text-anchor="start">
+<tspan x="1264" dy="0">保存和恢复寄存器等运行</tspan>
+<tspan x="1264" dy="43">环境，保证原程序或被打</tspan>
+<tspan x="1264" dy="43">断的 ISR 能继续执行</tspan>
+<tspan x="1264" dy="43">。</tspan>
+</text>
+  </g></g>
+  <g class="card">
+  <g>
+    <rect x="1760" y="760" width="500" height="360" rx="22" fill="#fff2e4" stroke="#c36a1d" stroke-width="4"/>
+    <rect x="1760" y="760" width="500" height="70" rx="22" fill="#c36a1d"/>
+    <path d="M1760 808h500v22h-500z" fill="#c36a1d"/>
+    <text x="2010" y="805" fill="#ffffff" font-size="34" font-weight="800" text-anchor="middle">
+<tspan x="2010" dy="0">顺序别背反</tspan>
+</text>
+    <text x="1794" y="876" fill="#5d3212" font-size="31" font-weight="520" text-anchor="start">
+<tspan x="1794" dy="0">先设置好屏蔽字，再开中</tspan>
+<tspan x="1794" dy="43">断；退出前先关中断，再</tspan>
+<tspan x="1794" dy="43">恢复屏蔽字和现场。</tspan>
+</text>
+  </g></g>
+  <g class="card"><rect x="1180" y="1250" width="1120" height="190" rx="28" fill="#142033" stroke="#142033" stroke-width="0"/>
+  <text x="1740" y="1320" fill="#ffffff" font-size="38" font-weight="850" text-anchor="middle">
+<tspan x="1740" dy="0">一句话：关/开中断管“能不能进”；屏蔽字管“谁能进”；现场保护管“回来后还能不能接着跑”。</tspan>
+</text></g>
+  
+</svg>

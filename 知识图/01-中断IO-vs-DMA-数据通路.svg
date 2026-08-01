@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1600" viewBox="0 0 2400 1600">
+<defs>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#233043" flood-opacity="0.16"/></filter>
+  <marker id="arrow-2d4059" markerWidth="14" markerHeight="14" refX="11" refY="5" orient="auto"><path d="M0,0 L12,5 L0,10 Z" fill="#2d4059"/></marker>
+<marker id="arrow-2f6fb3" markerWidth="14" markerHeight="14" refX="11" refY="5" orient="auto"><path d="M0,0 L12,5 L0,10 Z" fill="#2f6fb3"/></marker>
+<marker id="arrow-2f8c5a" markerWidth="14" markerHeight="14" refX="11" refY="5" orient="auto"><path d="M0,0 L12,5 L0,10 Z" fill="#2f8c5a"/></marker>
+<marker id="arrow-c36a1d" markerWidth="14" markerHeight="14" refX="11" refY="5" orient="auto"><path d="M0,0 L12,5 L0,10 Z" fill="#c36a1d"/></marker>
+<marker id="arrow-bc4749" markerWidth="14" markerHeight="14" refX="11" refY="5" orient="auto"><path d="M0,0 L12,5 L0,10 Z" fill="#bc4749"/></marker>
+<marker id="arrow-6d5bd0" markerWidth="14" markerHeight="14" refX="11" refY="5" orient="auto"><path d="M0,0 L12,5 L0,10 Z" fill="#6d5bd0"/></marker>
+  <linearGradient id="paper" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fbfcff"/><stop offset="1" stop-color="#eef4fb"/></linearGradient>
+  <style>
+    text { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; }
+    .card { filter: url(#shadow); }
+  </style>
+</defs>
+<rect width="100%" height="100%" fill="url(#paper)"/>
+<circle cx="2180" cy="120" r="160" fill="#dcecff" opacity="0.65"/>
+<circle cx="180" cy="1460" r="210" fill="#e1f4e8" opacity="0.55"/>
+<text x="120" y="115" fill="#142033" font-size="52" font-weight="900" text-anchor="start">
+<tspan x="120" dy="0">13号知识图 ①：中断 I/O 与 DMA 的“直接数据交换”</tspan>
+</text>
+<text x="124" y="200" fill="#526173" font-size="29" font-weight="520" text-anchor="start">
+<tspan x="124" dy="0">把“谁和谁直接交换”拆开：CPU 寄存器参与不参与，是核心区别。</tspan>
+</text>
+
+  <g class="card">
+  <g>
+    <rect x="110" y="280" width="1010" height="900" rx="22" fill="#eaf3ff" stroke="#2f6fb3" stroke-width="4"/>
+    <rect x="110" y="280" width="1010" height="70" rx="22" fill="#2f6fb3"/>
+    <path d="M110 328h1010v22h-1010z" fill="#2f6fb3"/>
+    <text x="615" y="325" fill="#ffffff" font-size="34" font-weight="800" text-anchor="middle">
+<tspan x="615" dy="0">中断 I/O：CPU 被叫来搬数据</tspan>
+</text>
+    <text x="144" y="396" fill="#14385f" font-size="31" font-weight="520" text-anchor="start">
+<tspan x="144" dy="0">解决的是“CPU 要不要一直等”。外设准备好后发中</tspan>
+<tspan x="144" dy="43">断，CPU 执行中断服务程序，用 IN/OUT 指令搬数</tspan>
+<tspan x="144" dy="43">据。若数据最终要进主存，还要 CPU 再执行普通访</tspan>
+<tspan x="144" dy="43">存指令。</tspan>
+</text>
+  </g></g>
+  <g>
+    <rect x="185" y="610" width="210" height="150" rx="20" fill="#ffffff" stroke="#687384" stroke-width="5"/>
+    <text x="290" y="664" fill="#222a35" font-size="31" font-weight="850" text-anchor="middle">
+<tspan x="290" dy="0">外设</tspan>
+</text>
+    <text x="290" y="713" fill="#4e5b6b" font-size="24" font-weight="560" text-anchor="middle">
+<tspan x="290" dy="0">键盘/打印机</tspan>
+</text>
+  </g>
+  <g>
+    <rect x="455" y="610" width="250" height="150" rx="20" fill="#ffffff" stroke="#2f8c5a" stroke-width="5"/>
+    <text x="580" y="664" fill="#164830" font-size="31" font-weight="850" text-anchor="middle">
+<tspan x="580" dy="0">接口寄存器</tspan>
+</text>
+    <text x="580" y="713" fill="#4e5b6b" font-size="24" font-weight="560" text-anchor="middle">
+<tspan x="580" dy="0">数据缓冲/状态</tspan>
+</text>
+  </g>
+  <g>
+    <rect x="765" y="610" width="250" height="150" rx="20" fill="#ffffff" stroke="#c36a1d" stroke-width="5"/>
+    <text x="890" y="664" fill="#5d3212" font-size="31" font-weight="850" text-anchor="middle">
+<tspan x="890" dy="0">CPU 寄存器</tspan>
+</text>
+    <text x="890" y="713" fill="#4e5b6b" font-size="24" font-weight="560" text-anchor="middle">
+<tspan x="890" dy="0">IN / OUT</tspan>
+</text>
+  </g>
+  <g>
+    <rect x="765" y="850" width="250" height="150" rx="20" fill="#ffffff" stroke="#6d5bd0" stroke-width="5"/>
+    <text x="890" y="904" fill="#302957" font-size="31" font-weight="850" text-anchor="middle">
+<tspan x="890" dy="0">主存</tspan>
+</text>
+    <text x="890" y="953" fill="#4e5b6b" font-size="24" font-weight="560" text-anchor="middle">
+<tspan x="890" dy="0">缓冲区</tspan>
+</text>
+  </g>
+  <g>
+    <line x1="395" y1="685" x2="455" y2="685" stroke="#2f8c5a" stroke-width="7" stroke-linecap="round" marker-end="url(#arrow-2f8c5a)"/>
+    
+  </g>
+  <g>
+    <line x1="705" y1="685" x2="765" y2="685" stroke="#c36a1d" stroke-width="7" stroke-linecap="round" marker-end="url(#arrow-c36a1d)"/>
+    
+  </g>
+  <g>
+    <line x1="890" y1="760" x2="890" y2="850" stroke="#6d5bd0" stroke-width="7" stroke-linecap="round" marker-end="url(#arrow-6d5bd0)"/>
+    
+  </g>
+  <text x="190" y="1065" fill="#1d334d" font-size="31" font-weight="800" text-anchor="start">
+<tspan x="190" dy="0">路径：外设 → 接口寄存器 → CPU 寄存器 → 主存</tspan>
+<tspan x="190" dy="45">关键：CPU 不一直等，但 CPU 仍然搬数据</tspan>
+</text>
+  
+  <g class="card">
+  <g>
+    <rect x="1280" y="280" width="1010" height="900" rx="22" fill="#eaf8f0" stroke="#2f8c5a" stroke-width="4"/>
+    <rect x="1280" y="280" width="1010" height="70" rx="22" fill="#2f8c5a"/>
+    <path d="M1280 328h1010v22h-1010z" fill="#2f8c5a"/>
+    <text x="1785" y="325" fill="#ffffff" font-size="34" font-weight="800" text-anchor="middle">
+<tspan x="1785" dy="0">DMA：DMA 控制器搬数据块</tspan>
+</text>
+    <text x="1314" y="396" fill="#164830" font-size="31" font-weight="520" text-anchor="start">
+<tspan x="1314" dy="0">解决的是“CPU 搬不搬主要数据”。CPU 只初始化</tspan>
+<tspan x="1314" dy="43"> DMA 控制器，说明主存地址、数据个数和方向；数</tspan>
+<tspan x="1314" dy="43">据块传送由 DMA 控制器控制外设/接口与主存直接</tspan>
+<tspan x="1314" dy="43">交换。</tspan>
+</text>
+  </g></g>
+  <g>
+    <rect x="1365" y="640" width="250" height="150" rx="20" fill="#ffffff" stroke="#687384" stroke-width="5"/>
+    <text x="1490" y="694" fill="#222a35" font-size="31" font-weight="850" text-anchor="middle">
+<tspan x="1490" dy="0">外设/接口</tspan>
+</text>
+    <text x="1490" y="743" fill="#4e5b6b" font-size="24" font-weight="560" text-anchor="middle">
+<tspan x="1490" dy="0">设备数据端</tspan>
+</text>
+  </g>
+  <g>
+    <rect x="1715" y="640" width="280" height="150" rx="20" fill="#ffffff" stroke="#2f8c5a" stroke-width="5"/>
+    <text x="1855" y="694" fill="#164830" font-size="31" font-weight="850" text-anchor="middle">
+<tspan x="1855" dy="0">DMA 控制器</tspan>
+</text>
+    <text x="1855" y="743" fill="#4e5b6b" font-size="24" font-weight="560" text-anchor="middle">
+<tspan x="1855" dy="0">地址/计数/控制</tspan>
+</text>
+  </g>
+  <g>
+    <rect x="2100" y="640" width="150" height="150" rx="20" fill="#ffffff" stroke="#6d5bd0" stroke-width="5"/>
+    <text x="2175" y="694" fill="#302957" font-size="31" font-weight="850" text-anchor="middle">
+<tspan x="2175" dy="0">主存</tspan>
+</text>
+    <text x="2175" y="743" fill="#4e5b6b" font-size="24" font-weight="560" text-anchor="middle">
+<tspan x="2175" dy="0">缓冲区</tspan>
+</text>
+  </g>
+  <g>
+    <line x1="1615" y1="715" x2="1715" y2="715" stroke="#2f8c5a" stroke-width="7" stroke-linecap="round" marker-end="url(#arrow-2f8c5a)"/>
+    
+  </g>
+  <g>
+    <line x1="1995" y1="715" x2="2100" y2="715" stroke="#2f8c5a" stroke-width="7" stroke-linecap="round" marker-end="url(#arrow-2f8c5a)"/>
+    
+  </g>
+  <g>
+    <rect x="1645" y="900" width="420" height="140" rx="20" fill="#ffffff" stroke="#c36a1d" stroke-width="5"/>
+    <text x="1855" y="954" fill="#5d3212" font-size="31" font-weight="850" text-anchor="middle">
+<tspan x="1855" dy="0">CPU</tspan>
+</text>
+    <text x="1855" y="1003" fill="#4e5b6b" font-size="24" font-weight="560" text-anchor="middle">
+<tspan x="1855" dy="0">初始化 + 收尾；不搬主要数</tspan>
+<tspan x="1855" dy="34">据块</tspan>
+</text>
+  </g>
+  <g>
+    <line x1="1855" y1="900" x2="1855" y2="790" stroke="#c36a1d" stroke-width="6" stroke-linecap="round" marker-end="url(#arrow-c36a1d)"/>
+    
+  </g>
+  <text x="1365" y="1065" fill="#164830" font-size="31" font-weight="800" text-anchor="start">
+<tspan x="1365" dy="0">直接交换：外设/接口 ↔ 主存，不经 CPU 寄存器</tspan>
+<tspan x="1365" dy="45">关键：DMA 请求总线控制权；中断请求 CPU 时间</tspan>
+</text>
+  
+  <g class="card"><rect x="170" y="1300" width="2060" height="140" rx="26" fill="#142033" stroke="#142033" stroke-width="0"/>
+  <text x="1200" y="1365" fill="#ffffff" font-size="34" font-weight="850" text-anchor="middle">
+<tspan x="1200" dy="0">一句话：程序查询 = CPU 等 + CPU 搬；中断 I/O = CPU 不一直等 + CPU 搬；</tspan>
+<tspan x="1200" dy="46">DMA = CPU 不一直等 + CPU 不搬主要数据。</tspan>
+</text></g>
+</svg>

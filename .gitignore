@@ -1,0 +1,11 @@
+.DS_Store
+*.pdf
+*.docx
+*.xlsx
+*.log
+__pycache__/
+.venv*/
+.mineru*/
+.mistral_chunks/
+.codex*/
+
